@@ -1,0 +1,64 @@
+{
+  "scene": "Episode 1 - Scene 1: The Missing Son",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "assets_dir": "../../Assets/Scene1",
+  "shots": [
+    {
+      "id": "shot1",
+      "title": "Establishing the village",
+      "source": "scene1_bg_village_entrance_evening.jpg",
+      "duration": 4,
+      "camera": "slow_push_in",
+      "dialogue": ""
+    },
+    {
+      "id": "shot2",
+      "title": "The worried father",
+      "source": "scene1_shot2_worried_father.jpg",
+      "duration": 4,
+      "camera": "slow_push_in_right",
+      "dialogue": ""
+    },
+    {
+      "id": "shot3",
+      "title": "Villager approaches",
+      "source": "scene1_shot3_villager_approaches.jpg",
+      "duration": 5,
+      "camera": "gentle_push_in",
+      "dialogue": "Villager 1: \"Is something wrong? You've been standing here for quite some time.\""
+    },
+    {
+      "id": "shot4",
+      "title": "The father's explanation",
+      "source": "scene1_shot3_villager_approaches.jpg",
+      "duration": 6,
+      "camera": "tight_crop_father_m2",
+      "dialogue": "Father: \"My son went out for work this morning. He promised he'd return by evening, but he still hasn't come back.\""
+    },
+    {
+      "id": "shot5",
+      "title": "The villagers whisper",
+      "source": "scene1_shot7_closing_shot.jpg",
+      "duration": 5,
+      "camera": "crop_m4_f4_whisper",
+      "dialogue": "Villager 2: \"This has happened before.\" | Villager 3: \"Yes. When someone doesn't return before nightfall, there's a chance they may never come back.\""
+    },
+    {
+      "id": "shot6",
+      "title": "The father's reaction",
+      "source": "scene1_shot4_fathers_explanation.jpg",
+      "duration": 4,
+      "camera": "closeup_father_face",
+      "dialogue": ""
+    },
+    {
+      "id": "shot7",
+      "title": "Closing shot",
+      "source": "scene1_shot7_closing_shot.jpg",
+      "duration": 5,
+      "camera": "slow_pullback_dusk",
+      "dialogue": ""
+    }
+  ]
+}
