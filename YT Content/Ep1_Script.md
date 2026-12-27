@@ -557,7 +557,7 @@ Shikamaru examines it more closely.
 "You know what it is?"
 
 **Shikamaru:**  
-"Not everything. But I remember some information about its purpose. We'll have to investigate further."
+"Not exactly. I only remember fragments about its original purpose. There's a lot I don't know. We'll have to investigate further."
 
 Shourya eagerly asks:
 
@@ -586,7 +586,7 @@ He points towards a direction through the forest.
 
 **Transition:** Cut to Shourya and Shikamaru approaching the landmark.
 
-**Continuity note:** Shikamaru remembers only fragments of information about the stone and a report of an escape. He does not explain the summoning mechanism or know how the stone selected him.
+**Continuity note:** Shikamaru remembers only fragments about the stone's original purpose and a report of an escape. He does not know how the stone activates or selects a summoned character.
 
 ---
 
