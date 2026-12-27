@@ -473,6 +473,7 @@ Then the stone begins glowing more intensely.
 
 ### Opening visual
 - The bright flash gradually disappears.
+- The glow of the runestone fades completely.
 - A young man is now standing in front of Shourya.
 - He looks around, confused by his unfamiliar surroundings.
 
